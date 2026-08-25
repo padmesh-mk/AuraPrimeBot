@@ -197,6 +197,6 @@ This project is licensed under the **MIT License** — feel free to fork, use, o
 ## 🙌 Credits
 
 Made with ❤️ by [Padmesh](https://github.com/padmesh-mk)
-For bugs or questions, join the support server!
+For bugs or questions, join the support server!! 
 
 ```
