@@ -1,4 +1,4 @@
-# 🤖 AuraPrime - Multipurpose Python Discord Bot
+# 🤖 AuraPrime - Multipurpose Python Discord Bot. 
 
 AuraPrime is a feature-rich and modular Discord bot written in Python. It includes fun minigames, AFK tracking, donation and cookie logging, vote rewards, moderation tools, tag systems, and more - all designed to enhance your server experience. (Old)
 
